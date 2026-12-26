@@ -1,0 +1,16 @@
+{
+  "name": "bounty-guard",
+  "version": "1.0.0",
+  "description": "Security scanner CLI for bounty hunters — detect exposed secrets, vulnerable dependencies, and risky file permissions before you bid.",
+  "main": "src/index.js",
+  "bin": {
+    "bounty-guard": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "scan": "node src/index.js scan",
+    "test": "node --test"
+  },
+  "keywords": ["security", "scanner", "bounty", "cli", "audit"],
+  "license": "MIT"
+}
