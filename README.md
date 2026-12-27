@@ -55,7 +55,7 @@ Permission issues: 2 (LOW)
 Risk score: 7.2 / 10
 ```
 
-See `REPORT.md` for a full example.
+Example output:
 
 ## License
 
